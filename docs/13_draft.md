@@ -224,7 +224,7 @@ Table 3에서는 주 분석 결과의 일관성을 확인하기 위해 세 가�
 
 7 결론 및 연구의 한계 / 당뇨병 유병은 고혈압 유병과 관련되어 있다!
 
-[당뇨병_고혈압_발표자료.pdf](https://github.com/user-attachments/files/35721268/_._.pdf)
+[발표 최종본.pdf](https://github.com/user-attachments/files/35723954/default.pdf)
 
 ---
 
